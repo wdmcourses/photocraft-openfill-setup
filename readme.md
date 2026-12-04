@@ -2,6 +2,12 @@
 
 This repository holds two independent agent instructions for a portable, self-contained PhotoCraft + OpenFill bundle on Windows, Linux, and macOS. `setup.md` is the installer; `path.md` is an optional patch that only adds the Reference layer.
 
+## Clone
+
+```
+git clone https://github.com/wdmcourses/photocraft-openfill-setup . && rm -rf .git readme.md
+```
+
 ## Files
 
 - **`setup.md`** — installs the portable bundle from scratch into an empty folder. This is all most users need.
