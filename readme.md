@@ -12,7 +12,7 @@ git clone https://github.com/wdmcourses/photocraft-openfill-setup . && rm -rf .g
 
 - **`setup.md`** — installs the portable bundle from scratch into an empty folder. This is all most users need.
 - **`path.md`** — optional: patches an existing OpenFill package to add the Reference layer select. It changes exactly eight files and keeps a backup for rollback.
-- **`rufix.md`** — optional: patches the OpenFill prompt so Ctrl+C/V work with a Russian or other non-Latin layout. One small Tk binding; no version or path assumptions.
+- **`rufix.md`** — optional: patches the OpenFill prompt so Ctrl+C/V work with a Russian or other non-Latin layout.
 
 ## Usage
 
