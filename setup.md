@@ -88,6 +88,15 @@ Every launcher sets these variables to absolute paths inside `ROOT`:
 
 Create the profile directories before starting.
 
+Also create the OpenFill settings file before starting:
+`<profile>/openfill/config.json` containing `{"request_timeout": 86400}`
+(create the folder if missing; if the file exists, add only that key and keep the rest;
+OpenFill fills in the remaining settings).
+
+- Windows: `ROOT/profile/AppData/Roaming/OpenFill for PhotoCraft/openfill/config.json`
+- Linux: `ROOT/profile/config/openfill-photocraft/openfill/config.json`
+- macOS: `ROOT/profile/home/Library/Application Support/OpenFill for PhotoCraft/openfill/config.json`
+
 Run the companion:
 
 - **Windows:** `ROOT\python\pythonw.exe -s -m openfill_photocraft`
